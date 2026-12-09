@@ -305,22 +305,22 @@ b,strong{font-weight:700}
 .bnr p{margin:0}
 .bnr b,.bnr i{font-style:normal}
 .bnr__photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.bnr__rule{position:absolute;z-index:5;font-size:1.5cqw;font-weight:500;opacity:.85}
+.bnr__rule{position:absolute;z-index:5;font-size:2.4cqw;font-weight:700;line-height:1;padding:.5cqw .9cqw;background:rgba(255,255,255,.9);color:#333!important;border-radius:.6cqw}
 .bnr .num,.bnr b{font-family:var(--num);font-weight:800}
 
 /* 1 トヨタ（赤・集中線） */
-.bnr--toyota{background:repeating-conic-gradient(from 0deg at 30% 60%,#e8261a 0 6deg,#f2391f 6deg 12deg)}
+.bnr--toyota{background:repeating-conic-gradient(from 0deg at 30% 60%,#e8261a 0 6deg,#ec2f1d 6deg 12deg)}
 .bnr--toyota .bnr__photo{left:40%;width:28%;object-position:79% 0;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 25%);mask-image:linear-gradient(90deg,transparent 0,#000 25%)}
-.bnr--toyota .bnr__rule{left:1.5%;top:2.5%}
-.bnr--toyota .bnr__label{position:absolute;left:3%;top:8%;padding:.6cqw 2cqw;background:#fff;color:#1d2b5c;font-size:4.6cqw;font-weight:900;border-radius:1cqw;box-shadow:.6cqw .6cqw 0 #ffd400}
-.bnr--toyota .bnr__shout{position:absolute;left:2.5%;top:28%;font-size:7cqw;font-weight:900;color:#fff;-webkit-text-stroke:1.6cqw #1d2b5c;paint-order:stroke fill;transform:rotate(-4deg);transform-origin:left}
-.bnr--toyota .bnr__bubble{position:absolute;z-index:2;left:49%;top:47%;padding:1cqw 1.6cqw;background:#fff;color:#1d2b5c;font-size:2.3cqw;font-weight:900;border-radius:2cqw;transform:rotate(12deg);box-shadow:0 .5cqw 0 rgba(0,0,0,.2)}
+.bnr--toyota .bnr__rule{left:1.5%;top:1.5%}
+.bnr--toyota .bnr__label{position:absolute;left:3%;top:11%;padding:.6cqw 2cqw;background:#fff;color:#1d2b5c;font-size:4.6cqw;font-weight:900;border-radius:1cqw;box-shadow:.6cqw .6cqw 0 #ffd400}
+.bnr--toyota .bnr__shout{position:absolute;left:2.5%;top:32%;font-size:7cqw;font-weight:900;color:#fff;-webkit-text-stroke:1.1cqw #1d2b5c;paint-order:stroke fill;transform:rotate(-4deg);transform-origin:left}
+.bnr--toyota .bnr__bubble{position:absolute;z-index:2;left:49%;top:47%;padding:1cqw 1.6cqw;background:#fff;color:#1d2b5c;font-size:2.3cqw;font-weight:900;border-radius:2cqw;transform:rotate(5deg);box-shadow:0 .3cqw 0 rgba(0,0,0,.12)}
 .bnr--toyota .bnr__up{position:absolute;left:2%;bottom:4%;display:flex;align-items:flex-end;gap:1cqw}
 .bnr--toyota .bnr__up small{display:block;font-size:2.6cqw;font-weight:900}
 .bnr--toyota .bnr__from{padding:.8cqw 1.4cqw;background:#1d2b5c;border-radius:1cqw;line-height:1}
 .bnr--toyota .bnr__from b{font-size:8.5cqw}
 .bnr--toyota .bnr__from i{font-size:2.6cqw;font-weight:900}
-.bnr--toyota .bnr__arrow{font-size:5cqw;margin-bottom:2cqw;color:#fff}
+.bnr--toyota .bnr__arrow{font-size:3.8cqw;margin-bottom:2cqw;color:#fff}
 .bnr--toyota .bnr__to{display:flex;align-items:flex-end;padding:.8cqw 1.8cqw;background:#1d2b5c;border-radius:5cqw;line-height:.9;position:relative}
 .bnr--toyota .bnr__to small{position:absolute;left:8%;top:-2.8cqw;padding:.2cqw 1.4cqw;background:#1d2b5c;border-radius:2cqw}
 .bnr--toyota .bnr__to b{font-size:14cqw;color:#ffd400;-webkit-text-stroke:.5cqw #7a3b00;paint-order:stroke fill}
@@ -339,10 +339,10 @@ b,strong{font-weight:700}
 
 /* 2 ダイハツ 京都（写真＋赤い帯） */
 .bnr--dh{background:linear-gradient(90deg,#c9d1da,#dfe4ea)}
-.bnr--dh .bnr__photo{left:31%;width:46%;object-position:50% 15%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20%);mask-image:linear-gradient(90deg,transparent 0,#000 20%)}
+.bnr--dh .bnr__photo{left:39%;width:60%;object-position:50% 20%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 20%);mask-image:linear-gradient(90deg,transparent 0,#000 20%)}
 .bnr--dh .bnr__rule{right:1.5%;top:2.5%;color:#666}
 .bnr--dh .bnr__maker{position:absolute;left:0;top:0;padding:1cqw 2.4cqw;background:#c8102e;font-size:2.6cqw;font-weight:900;letter-spacing:.1em}
-.bnr--dh .bnr__shout{position:absolute;left:2%;top:26%;display:flex;flex-direction:column;font-size:8cqw;font-weight:900;-webkit-text-stroke:1.2cqw #222;paint-order:stroke fill;transform:rotate(-6deg);transform-origin:left;line-height:1.1}
+.bnr--dh .bnr__shout{position:absolute;left:2%;top:26%;display:flex;flex-direction:column;font-size:8cqw;font-weight:900;-webkit-text-stroke:.85cqw #222;paint-order:stroke fill;transform:rotate(-6deg);transform-origin:left;line-height:1.1}
 .bnr--dh .bnr__shout span:last-child{font-size:9cqw}
 .bnr--dh .bnr__place{position:absolute;left:0;bottom:6%;padding:.8cqw 2.4cqw;background:#222;font-size:2.8cqw;font-weight:900}
 .bnr--dh .bnr__circles{position:absolute;left:32%;bottom:4%;display:flex;gap:1cqw}
@@ -350,9 +350,9 @@ b,strong{font-weight:700}
 .bnr--dh .bnr__circles span:first-child{font-size:2.5cqw}
 .bnr--dh .bnr__circles b{font-family:"Noto Sans JP",sans-serif;font-weight:900;font-size:3.6cqw}
 .bnr--dh .bnr__circles span:first-child b{font-size:4.6cqw}
-.bnr--dh .bnr__box{position:absolute;right:2%;top:9%;width:32%;padding:1.4cqw 1cqw 2cqw;background:#fff;color:#222;text-align:center;box-shadow:0 .5cqw 1.5cqw rgba(0,0,0,.2)}
-.bnr--dh .bnr__box small{display:block;margin:0 auto 1.4cqw;padding:.6cqw 1cqw;background:#222;color:#fff;font-size:1.9cqw;font-weight:700}
-.bnr--dh .bnr__box b{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:900;font-size:4.2cqw;line-height:1.25}
+.bnr--dh .bnr__box{position:absolute;right:1.5%;top:9%;width:26%;padding:1.4cqw 1cqw 2cqw;background:#fff;color:#222;text-align:center;box-shadow:0 .2cqw .6cqw rgba(0,0,0,.12)}
+.bnr--dh .bnr__box small{display:block;margin:0 auto 1.4cqw;padding:.6cqw .6cqw;background:#222;color:#fff;font-size:1.55cqw;white-space:nowrap;font-weight:700}
+.bnr--dh .bnr__box b{display:block;font-family:"Noto Sans JP",sans-serif;font-weight:900;font-size:3.8cqw;line-height:1.25}
 .bnr--dh .bnr__red{position:absolute;right:0;bottom:0;width:42%;height:38%;display:flex;align-items:center;justify-content:center;gap:.8cqw;background:linear-gradient(100deg,transparent 0 6%,#e3242b 6%)}
 .bnr--dh .bnr__red small{font-size:2.9cqw;font-weight:900;line-height:1.15;margin-left:4%}
 .bnr--dh .bnr__red b{font-size:12cqw;line-height:1}
@@ -360,14 +360,14 @@ b,strong{font-weight:700}
 
 /* 3 豊田自動織機（青・幾何学） */
 .bnr--sk{background:linear-gradient(135deg,#eaf3ff 0,#cfe2fb 60%,#9cc4f2 100%)}
-.bnr--sk::before{content:"";position:absolute;inset:0;background:linear-gradient(60deg,transparent 40%,rgba(255,255,255,.55) 40% 52%,transparent 52%),linear-gradient(120deg,transparent 62%,rgba(30,110,220,.18) 62% 72%,transparent 72%)}
+.bnr--sk::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 62%,rgba(30,110,220,.18) 62% 72%,transparent 72%)}
 .bnr--sk .bnr__photo{left:28%;width:45%;object-position:80% 20%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 25%);mask-image:linear-gradient(90deg,transparent 0,#000 25%)}
 .bnr--sk .bnr__rule{left:56%;bottom:3%;color:#335}
 .bnr--sk .bnr__catch{position:absolute;left:3%;top:10%;z-index:2;display:flex;flex-direction:column;align-items:flex-start;color:#1d3f9b;font-weight:900;transform:rotate(-6deg);transform-origin:left}
 .bnr--sk .l1{font-size:5.4cqw;-webkit-text-stroke:.8cqw #fff;paint-order:stroke fill}
-.bnr--sk .l2{font-size:8.6cqw;-webkit-text-stroke:1cqw #fff;paint-order:stroke fill;margin:.4cqw 0}
+.bnr--sk .l2{font-size:8.6cqw;-webkit-text-stroke:.8cqw #fff;paint-order:stroke fill;margin:.4cqw 0}
 .bnr--sk .l2 b{font-size:11cqw}
-.bnr--sk .l3{padding:.6cqw 2cqw;background:#fff;color:#1d2b5c;font-size:6.4cqw;box-shadow:0 .5cqw 1.2cqw rgba(0,0,0,.15)}
+.bnr--sk .l3{padding:.6cqw 2cqw;background:#fff;color:#1d2b5c;font-size:6.4cqw;box-shadow:0 .2cqw .5cqw rgba(0,0,0,.1)}
 .bnr--sk .bnr__side{position:absolute;right:0;top:0;bottom:0;width:30%;background:#fff;color:#1d2b5c;text-align:center;display:flex;flex-direction:column}
 .bnr--sk .bnr__maker{padding:2.2cqw 0 1cqw;font-size:2.2cqw;font-weight:900;color:#1f5fbf;border-bottom:.4cqw dotted #1f5fbf;margin:0 6%}
 .bnr--sk .bnr__free{padding:1.4cqw 0;font-size:4.4cqw;font-weight:900}
@@ -381,12 +381,12 @@ b,strong{font-weight:700}
 
 /* 4 ダイハツ九州（青緑・写真） */
 .bnr--kq{background:#cfdde3}
-.bnr--kq .bnr__photo{width:78%;object-position:70% 15%}
-.bnr--kq::after{content:"";position:absolute;left:0;top:0;bottom:0;width:60%;background:linear-gradient(90deg,rgba(18,72,92,.35),transparent)}
+.bnr--kq .bnr__photo{width:78%;object-position:52% 15%}
+.bnr--kq::after{content:"";position:absolute;left:0;top:0;bottom:0;width:60%;background:linear-gradient(90deg,rgba(18,72,92,.16),transparent)}
 .bnr--kq .bnr__rule{right:31%;top:2.5%;z-index:5;color:#334}
 .bnr--kq .bnr__direct{position:absolute;z-index:2;left:9%;top:6%;padding:.4cqw 2cqw;background:#1b4f68;border:.3cqw solid #fff;font-size:3cqw;font-weight:900;letter-spacing:.06em}
 .bnr--kq .bnr__catch{position:absolute;z-index:2;left:2%;top:24%;display:flex;flex-direction:column;align-items:flex-start;gap:1.4cqw}
-.bnr--kq .bnr__catch span{padding:.4cqw 1.6cqw;background:#fff;color:#1b5f7a;font-size:5.2cqw;font-weight:900;letter-spacing:.04em}
+.bnr--kq .bnr__catch span{padding:.4cqw 1.6cqw;background:#1b5f7a;color:#fff;font-size:5.2cqw;font-weight:900;letter-spacing:.04em}
 .bnr--kq .bnr__side{position:absolute;z-index:2;right:0;top:0;width:30%;height:80%;background:rgba(255,255,255,.95);color:#222;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .bnr--kq .bnr__side small{font-size:2.6cqw;font-weight:900;border-bottom:.3cqw solid #222;padding-bottom:.6cqw}
 .bnr--kq .bnr__big{display:flex;align-items:center;gap:.6cqw;color:#d9131b;line-height:1;margin-top:1cqw}
